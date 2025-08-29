@@ -1,0 +1,380 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  @import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+header {
+  background-color: white;
+  position: fixed;
+  z-index: 5;
+  box-shadow: 0px 1px 10px;
+  width: 100%;
+  height: 10vh;
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+}
+header ol {
+  display: flex;
+  gap: 30px;
+}
+header button:hover {
+  background-color: red;
+}
+header button:active {
+  background-color: black;
+}
+header button {
+  cursor: pointer;
+  color: white;
+  background-color: #f3603c;
+  border-radius: 22px;
+  width: 137px;
+  height: 44px;
+  border: 1px solid #ff9f8e;
+}
+header ol a:hover {
+  color: red;
+}
+header ol a {
+  list-style-type: none;
+  text-decoration: none;
+}
+main {
+  position: relative;
+  top: 160px;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.section1 {
+  display: flex;
+}
+.section1 img {
+  width: 540px;
+  height: 485px;
+}
+.section1text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  gap: 20px;
+}
+.section1text h1 {
+  width: 500px;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: -1px;
+  color: #242d52;
+}
+.section1text p {
+  width: 350px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  opacity: 50.25%;
+}
+.section1text button {
+  cursor: pointer;
+  color: white;
+  background-color: #f3603c;
+  border-radius: 22px;
+  width: 137px;
+  height: 44px;
+  border: 1px solid #ff9f8e;
+}
+.section1text button:hover {
+  background-color: red;
+}
+.section1text button:active {
+  background-color: black;
+}
+.section2 {
+  display: flex;
+  justify-content: space-between;
+}
+.section2div1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section2div1 h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -0.71px;
+  width: 445px;
+}
+.section2div1 p {
+  font-weight: 400;
+  line-height: 26px;
+  font-size: 16px;
+  opacity: 50.25%;
+  color: #242d52;
+  width: 350px;
+}
+.section2div2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section2insdiv1 {
+  display: flex;
+  gap: 20px;
+  width: 540px;
+}
+.number1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  width: 67px;
+  height: 39px;
+  border-radius: 39px;
+  border: none;
+  background-color: #f3603c;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+}
+.section2insdiv1text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.section2insdiv1text h1 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29%;
+  width: 227px;
+  color: #242d52;
+}
+.section2insdiv1text p {
+  width: 445px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  opacity: 50.25%;
+}
+.section3 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  text-align: center;
+}
+.section3 h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -0.77px;
+  color: #242d52;
+  width: 730px;
+}
+.section3 button {
+  background-color: #f3603c;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  color: white;
+  cursor: pointer;
+  width: 137px;
+  height: 44px;
+  border-radius: 22px;
+  border: 1px solid #ff9f8e;
+}
+.section3 button:hover {
+  background-color: red;
+}
+.section3 button:active {
+  background-color: black;
+}
+.users {
+  display: flex;
+  gap: 30px;
+}
+.user1 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 540px;
+  height: 220px;
+  background-color: whitesmoke;
+}
+.user1 img {
+  position: absolute;
+  margin-top: -220px;
+  width: 72px;
+  height: 72px;
+}
+.user1 h1 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.29px;
+  width: 235px;
+  color: #242d52;
+}
+.user1 p {
+  opacity: 50.25%;
+  width: 460px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #242d52;
+}
+footer {
+  position: relative;
+  top: 300px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.footerinsdiv1 img {
+  z-index: 0;
+  position: relative;
+  right: 40%;
+}
+.footerimg2 {
+  position: relative;
+  z-index: 0;
+  position: relative;
+  left: 13%;
+  top: -40px;
+}
+.footerdiv1 {
+  height: 220px;
+  width: 100%;
+  background-color: #f3603c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerinsdiv1 {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footerinsdiv1 button {
+  position: relative;
+  left: 200px;
+  background-color: white;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 100%;
+  color: #f3603c;
+  cursor: pointer;
+  width: 300px;
+  height: 44px;
+  border-radius: 22px;
+  border: 1px solid #ff9f8e;
+}
+.footerinsdiv1 button:hover {
+  background-color: red;
+  color: white;
+}
+.footerinsdiv1 button:active {
+  background-color: black;
+  color: white;
+}
+.footerinsdiv1 h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -0.71px;
+  color: white;
+  width: 800px;
+}
+.footerdiv2 {
+  width: 100%;
+  height: 250px;
+  background-color: #1d1e25;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerinsdiv2 {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+.social {
+  display: flex;
+  gap: 10px;
+}
+.manage {
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+.footerinsdiv2 ol {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.footerinsdiv2 ol a:hover {
+  color: red;
+}
+.footerinsdiv2 ol a {
+  color: white;
+  list-style-type: none;
+  text-decoration: none;
+}
+.lastbuttons {
+  display: flex;
+  gap: 10px;
+}
+.lastbuttons input {
+  width: 200px;
+  height: 44px;
+  border-radius: 22px;
+}
+.lastbuttons button:hover {
+  background-color: red;
+  color: white;
+}
+.lastbuttons button:active {
+  background-color: black;
+  color: white;
+}
+.lastbuttons button {
+  cursor: pointer;
+  width: 64px;
+  height: 44px;
+  border-radius: 22px;
+  color: white;
+  line-height: 100%;
+  font-size: 13px;
+  font-weight: 700;
+  background-color: #f3603c;
+}
+.lastdiv {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+}
+.lastdiv p {
+  color: #ffffff;
+  opacity: 50.25%;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: -0.2px;
+}
